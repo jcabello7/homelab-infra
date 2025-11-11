@@ -1,0 +1,2 @@
+# El provider toma credenciales de ENV: PM_API_URL, PM_API_TOKEN_ID, PM_API_TOKEN_SECRET, PM_TLS_INSECURE
+provider "proxmox" {}

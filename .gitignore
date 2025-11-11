@@ -1,0 +1,30 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.*
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+tfplan*
+*.lock.hcl*
+.terraform.lock.hcl
+
+# Local secrets
+.env
+*.tfvars
+*.tfvars.json
+*.enc.tfvars
+secrets.*
+*.key
+*.pub
+
+# Python/venv (si usas scripts)
+__pycache__/
+.venv/
+
+# Others
+*.log
+*.tmp
+examples/ansible/dev_vm.json

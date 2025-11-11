@@ -1,0 +1,7 @@
+---
+- name: Smoke test contra la VM de Terraform
+  hosts: dev_sample
+  gather_facts: false
+  tasks:
+    - name: Hacer ping
+      ansible.builtin.ping:
