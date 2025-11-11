@@ -1,16 +1,16 @@
 # Ejemplo activable para validar la tubería end-to-end con una VM clonada desde template.
 locals {
   example_vm = {
-    name     = "dev-sample"
-    vmid     = 9100
-    node     = "hpz2"
-    pool     = "dev"
-    template = "tpl-ubuntu-24.04"
-    cores    = 2
-    memory   = 2048
-    disk_gb  = 20
-    storage  = "pve-fast"
-    bridge   = "vmbr0"
+    name           = "dev-sample"
+    vmid           = 9100
+    node           = "hpz2"
+    pool           = "dev"
+    template       = "tpl-ubuntu-24.04"
+    cores          = 2
+    memory         = 2048
+    disk_gb        = 20
+    storage        = "pve-fast"
+    bridge         = "vmbr0"
     ssh_public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDQsbkw3ewHTgtmJw1eb72MLAC8Wqh7U2S6cbKi8SSOn jose@JoseDesp"
   }
 }
